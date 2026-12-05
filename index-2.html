@@ -73,3 +73,5 @@ function complete(redirect){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateTimer()});
 state=readSaved();if(state?.stage==='decision'){decision()}else if(state?.stage==='complete'){complete(false)}else{startScreen()}
 </script></body></html>
+
+<!-- Redeploy -->
